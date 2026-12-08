@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #f4f6fa;
+  color: #202633;
+  font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  line-height: 1.6;
+}
+
+main,
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.35;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #2459a6;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+textarea,
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd2df;
+  border-radius: 8px;
+  background: white;
+}
+
+.card,
+section {
+  margin: 14px 0;
+  padding: 16px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 2px 10px #18274412;
+}
+
+.statgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.stat {
+  padding: 12px;
+  border: 1px solid #e1e6ef;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.muted {
+  color: #687386;
+}
+
+.ball {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 4px;
+  border-radius: 50%;
+  background: #e9a52c;
+  color: #fff;
+  font-weight: 700;
+}
+
+.record {
+  padding: 8px 0;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+#updateStatus,
+#reason,
+#backtestResult {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .card,
+  section {
+    padding: 12px;
+  }
+
+  button {
+    width: 100%;
+    margin: 4px 0;
+  }
+}
