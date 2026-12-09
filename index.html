@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2459a6">
+  <title>今彩539分析工具</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>今彩539分析工具</h1>
+    <p class="muted">依歷史開獎資料統計，產生一組參考號碼。彩票開獎具隨機性，分析結果不保證中獎。</p>
+
+    <section class="card">
+      <h2>開獎資料</h2>
+      <p id="dataCount">目前資料：0 期</p>
+      <button id="updateLatest" type="button">更新最新開獎資料</button>
+      <p id="updateStatus" class="muted">尚未更新。</p>
+    </section>
+
+    <section class="card">
+      <h2>推薦號碼</h2>
+      <button id="recommend" type="button">產生一組推薦</button>
+      <div id="numbers" aria-live="polite"></div>
+      <p id="reason" class="muted">請先更新或匯入歷史開獎資料。</p>
+    </section>
+
+    <section class="card">
+      <h2>近期开奖頻率</h2>
+      <div id="stats">
+        <p class="muted">尚未匯入開獎資料。</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>匯入歷史資料</h2>
+      <p>可選擇 CSV／JSON 檔案，或貼上每期開獎號碼（每行一組5個不同的01～39號碼）。</p>
+      <input id="file" type="file" accept=".csv,.txt,.json">
+      <textarea id="paste" rows="5" placeholder="例如：03,08,15,22,39"></textarea>
+      <button id="importText" type="button">匯入貼上的資料</button>
+    </section>
+
+    <section class="card">
+      <h2>推薦紀錄</h2>
+      <div id="history">尚無紀錄</div>
+    </section>
+
+    <section class="card">
+      <h2>歷史回測</h2>
+      <button id="backtest" type="button">執行簡易回測</button>
+      <div id="backtestResult"></div>
+    </section>
+
+    <section class="card">
+      <h2>資料備份</h2>
+      <p>可將本機保存的開獎資料與推薦紀錄匯出備份。</p>
+      <button id="export" type="button">匯出 JSON 備份</button>
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
