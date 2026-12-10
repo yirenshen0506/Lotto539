@@ -1,0 +1,18 @@
+{
+  "name": "今彩539分析工具",
+  "short_name": "今彩539",
+  "description": "今彩539歷史開獎分析與單組號碼推薦",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#2459a6",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
